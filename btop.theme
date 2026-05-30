@@ -1,0 +1,83 @@
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#100d05"
+
+# Main text color
+theme[main_fg]="#d7c8b2"
+
+# Title color for boxes
+theme[title]="#d7c8b2"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#b2a28d"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#28251e"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#d7c8b2"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#686660"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#d7c8b2"
+
+# Background color of the percentage meters
+theme[meter_bg]="#28251e"
+
+# Misc colors for processes box
+theme[proc_misc]="#9d9d85"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#977b7b"
+theme[mem_box]="#7c7c64"
+theme[net_box]="#977b7c"
+theme[proc_box]="#b2a28d"
+
+# Box divider line and small boxes line color
+theme[div_line]="#686660"
+
+# Temperature graph color (Green -> Yellow -> Red)
+theme[temp_start]="#7c7c64"
+theme[temp_mid]="#9c917a"
+theme[temp_end]="#977b7c"
+
+# CPU graph colors (Teal -> Blue -> Purple)
+theme[cpu_start]="#9d9d85"
+theme[cpu_mid]="#b2a28d"
+theme[cpu_end]="#977b7b"
+
+# Mem/Disk free meter
+theme[free_start]="#977b7b"
+theme[free_mid]="#b2a28d"
+theme[free_end]="#9d9d85"
+
+# Mem/Disk cached meter
+theme[cached_start]="#b2a28d"
+theme[cached_mid]="#9d9d85"
+theme[cached_end]="#977b7b"
+
+# Mem/Disk available meter
+theme[available_start]="#9c917a"
+theme[available_mid]="#977b7c"
+theme[available_end]="#977b7c"
+
+# Mem/Disk used meter (Green -> Teal -> Blue)
+theme[used_start]="#7c7c64"
+theme[used_mid]="#9d9d85"
+theme[used_end]="#b2a28d"
+
+# Download graph colors
+theme[download_start]="#9c917a"
+theme[download_mid]="#977b7c"
+theme[download_end]="#977b7c"
+
+# Upload graph colors (Green -> Teal -> Blue)
+theme[upload_start]="#7c7c64"
+theme[upload_mid]="#9d9d85"
+theme[upload_end]="#b2a28d"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#9d9d85"
+theme[process_mid]="#b2a28d"
+theme[process_end]="#977b7b"

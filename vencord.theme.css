@@ -1,0 +1,29 @@
+/**
+* @name base16 Discord
+* @author @bypass_
+* @version 0.1.0
+* @description Built using Toxic City
+* @source https://github.com/imbypass/base16-Discord
+**/
+
+/* import the parent */
+@import url('https://imbypass.github.io/base16-discord/omarchy-discord.theme.css');
+
+:root {
+    --color00: #100d05;
+    --color01: #977b7c;
+    --color02: #7c7c64;
+    --color03: #9c917a;
+    --color04: #b2a28d;
+    --color05: #977b7b;
+    --color06: #9d9d85;
+    --color07: #d7c8b2;
+    --color08: #686660;
+    --color09: #bf9ea0;
+    --color10: #a0a181;
+    --color11: #c2b798;
+    --color12: #dac8ad;
+    --color13: #bf9e9e;
+    --color14: #c2c3a4;
+    --color15: #f1d39d;
+}
